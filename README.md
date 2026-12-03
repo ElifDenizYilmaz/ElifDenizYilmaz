@@ -11,7 +11,7 @@ Electrical & Electronics Engineering student at **Ege University** (İzmir, Tür
 | Project | What it is |
 |---|---|
 | [Magnetic Flux Density Meter](https://github.com/ElifDenizYilmaz/hall-flux-meter) | STM32F103 + UGN3503 Hall sensor + SSD1306 OLED, showing field strength in mT *(work in progress)* |
-| Lead Compensator Circuit | Op-amp lead compensator on a single-layer EAGLE PCB, verified on the oscilloscope against simulation *(repo coming soon)* |
+| [Lead Compensator: Design to PCB](https://github.com/ElifDenizYilmaz/lead-compensator) | Root locus design, Simulink and LTspice simulation, single-layer op-amp PCB verified on the oscilloscope |
 | Piezoelectric Energy Harvesting Workshop | 10 hands-on kits and a worksheet for a high-school community service workshop *(repo coming soon)* |
 | Electronics Lab Simulations | LTspice simulations compared with my own lab measurements *(repo coming soon)* |
 
