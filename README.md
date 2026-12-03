@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Elif Deniz Yılmaz
 
-<!--
-**ElifDenizYilmaz/ElifDenizYilmaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical & Electronics Engineering student at **Ege University** (İzmir, Türkiye), interested in power electronics, embedded systems and electric vehicles.
 
-Here are some ideas to get you started:
+- Electrical (HV & Safety) team member at **Ege Pacers** Formula Student electric vehicle team
+- Volunteer lab assistant on a magnetic field generator in a TÜBİTAK-funded research project at Ege University
+- Looking for a summer 2027 engineering internship
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is |
+|---|---|
+| Magnetic Flux Density Meter | STM32F103 + UGN3503 Hall sensor + SSD1306 OLED, showing field strength in mT *(repo coming soon)* |
+| Lead Compensator Circuit | Op-amp lead compensator on a single-layer EAGLE PCB, verified on the oscilloscope against simulation *(repo coming soon)* |
+| Electronics Lab Simulations | LTspice simulations compared with my own lab measurements *(repo coming soon)* |
+
+## Tools
+
+C · C++ · Python · MATLAB · STM32CubeIDE · LTspice · Proteus · KiCad · EAGLE / Fusion Electronics · LaTeX
+
+## Contact
+
+e.deniz.yilmaz12157@gmail.com
