@@ -12,7 +12,7 @@ Electrical & Electronics Engineering student at **Ege University** (İzmir, Tür
 |---|---|
 | [Magnetic Flux Density Meter](https://github.com/ElifDenizYilmaz/hall-flux-meter) | STM32F103 + UGN3503 Hall sensor + SSD1306 OLED, showing field strength in mT *(work in progress)* |
 | [Lead Compensator: Design to PCB](https://github.com/ElifDenizYilmaz/lead-compensator) | Root locus design, Simulink and LTspice simulation, single-layer op-amp PCB verified on the oscilloscope |
-| Piezoelectric Energy Harvesting Workshop | 10 hands-on kits and a worksheet for a high-school community service workshop *(repo coming soon)* |
+| [Piezoelectric Energy Harvesting Workshop](https://github.com/ElifDenizYilmaz/piezo-energy-harvesting-workshop) | 10 hands-on kits and a worksheet; taught to about 25 high-school students as a community service project |
 | Electronics Lab Simulations | LTspice simulations compared with my own lab measurements *(repo coming soon)* |
 
 ## Tools
